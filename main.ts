@@ -6,9 +6,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const SPEND: string = "I'd spend $40 on groceries, $30 on a haircut,";
-const KEEP: string = "and keep $30 for the bus fare to the interview —";
-const REASON: string = "because the last hundred isn't for dreaming,";
-const PUNCHLINE: string = "it's for getting hired.";
+const KEEP: string = "and keep $30 for bus fare to the interview —";
+const REASON: string = "because the last hundred isn't for daydreaming,";
+const PUNCHLINE: string = "it's for landing the job.";
 
 function renderLine(): string {
   return [SPEND, KEEP, REASON, PUNCHLINE].join(" ");
